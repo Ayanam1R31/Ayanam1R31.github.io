@@ -179,6 +179,29 @@ button:focus-visible {
   }
 }
 
+/* Home intro line */
+.intro {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 0.5rem 1.5rem;
+  padding: clamp(1rem, 2.5vw, 1.75rem) var(--gutter) 0;
+}
+
+.intro h1 {
+  font-size: clamp(1.6rem, 3.2vw, 2.6rem);
+  font-weight: 600;
+  line-height: 1;
+  letter-spacing: -0.035em;
+  text-transform: uppercase;
+}
+
+.intro .mono {
+  font-size: clamp(0.85rem, 1.3vw, 1.05rem);
+  text-transform: uppercase;
+}
+
 /* Hero */
 .hero {
   position: relative;

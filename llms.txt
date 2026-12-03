@@ -90,7 +90,7 @@ This file is a plain-text summary of Owen Maute's portfolio for search engines, 
 
 ## Pages
 
-- [Home](https://ayanam1r31.github.io/): overview, experience, recognition, contact
+- [Home](https://ayanam1r31.github.io/): overview, experience, recognition, publications, contact
 - [Project ADAM](https://ayanam1r31.github.io/projects/project-adam.html)
 - [Project LILITH](https://ayanam1r31.github.io/projects/project-lilith.html)
 - [RadAround](https://ayanam1r31.github.io/projects/radaround.html)
