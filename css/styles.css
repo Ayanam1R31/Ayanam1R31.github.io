@@ -471,6 +471,22 @@ button:focus-visible {
   }
 }
 
+/* Photo inside a band */
+.band-photo {
+  margin-top: 2rem;
+}
+
+.band-photo img {
+  width: 100%;
+  height: auto;
+}
+
+.band-photo figcaption {
+  margin-top: 0.6rem;
+  font-size: 0.85rem;
+  text-transform: uppercase;
+}
+
 /* Rows (experience, facts) */
 .rows > li {
   display: grid;

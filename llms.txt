@@ -28,6 +28,7 @@ This file is a plain-text summary of Owen Maute's portfolio for search engines, 
 
 ## Recognition
 
+- 2nd Place, Best Engineering, Hackallax (hardware hackathon presented by Parallax and Anthropic, Parallax Factory, Brisbane, CA), December 2026, with team Dr. Claude on the Air Motor Challenge
 - College of Engineering Researcher of the Year, Embry-Riddle, 2025-2026
 - Best Poster Award, 2026, for the Project ADAM hybrid microturbine
 - First author, IEEE Military Communications Conference (MILCOM) 2025, Los Angeles
