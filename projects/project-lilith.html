@@ -19,7 +19,6 @@
 
   <header class="site-header">
     <nav class="nav" aria-label="Main">
-      <a class="nav-brand" href="../index.html">Owen Maute</a>
       <button class="nav-toggle" type="button" aria-expanded="false">Menu</button>
       <ul class="nav-links"><li><a href="../projects/project-adam.html">ADAM</a></li><li><a href="../projects/project-lilith.html">LILITH</a></li><li><a href="../projects/radaround.html">RadAround</a></li><li><a href="../projects/modumotor.html">ModuMotor</a></li><li><a href="../projects/technion.html">Technion</a></li><li><a href="../projects/xjep.html">XJEP</a></li></ul>
       <ul class="nav-side">
@@ -30,8 +29,13 @@
   </header>
 
   <main id="main">
-    <section class="hero hero--project">
-      <img class="hero-media" src="../assets/images/project-lilith/title.png" alt="">
+    <section class="video-hero" aria-label="LILITH video">
+      <video class="video-hero-media" src="../assets/images/project-lilith/lilith-hype.mp4" autoplay muted loop playsinline preload="auto"></video>
+      <button class="video-sound mono" type="button" aria-pressed="false">Sound on</button>
+      <a class="video-scroll mono" href="#lilith-details">Scroll &darr;&#xFE0E;</a>
+    </section>
+
+    <section class="hero hero--project hero--text" id="lilith-details">
       <p class="mono">02 / 06 &nbsp;/&nbsp; Founder</p>
       <h1>Project LILITH</h1>
       <p class="hero-lead">An 18 kg unmanned aircraft that takes off vertically and cruises at Mach 0.62 on the ADAM powerplant.</p>
@@ -60,14 +64,10 @@
       </div>
     </section>
 
-    <section class="gallery" aria-label="Photos">
-      <figure class="wide"><img src="../assets/images/project-lilith/vtol.jpg" alt="VTOL configuration" loading="lazy"><figcaption class="mono">VTOL configuration</figcaption></figure>
-      <figure class="wide"><img src="../assets/images/project-lilith/cruise.jpg" alt="Cruise configuration, props folded" loading="lazy"><figcaption class="mono">Cruise configuration, props folded</figcaption></figure>
-      <figure class="wide"><img src="../assets/images/project-lilith/wireframe.png" alt="Wireframe with the ADAM powerplant installed" loading="lazy"><figcaption class="mono">Wireframe with the ADAM powerplant installed</figcaption></figure>
-      <figure><img src="../assets/images/project-lilith/deck-16.jpg" alt="Airframe design" loading="lazy"><figcaption class="mono">Airframe design</figcaption></figure>
-      <figure><img src="../assets/images/project-lilith/deck-21.jpg" alt="Airframe design" loading="lazy"><figcaption class="mono">Airframe design</figcaption></figure>
-      <figure><img src="../assets/images/project-lilith/deck-19.jpg" alt="CFD analysis" loading="lazy"><figcaption class="mono">CFD analysis</figcaption></figure>
-      <figure><img src="../assets/images/project-lilith/deck-20.jpg" alt="CFD analysis" loading="lazy"><figcaption class="mono">CFD analysis</figcaption></figure>
+    <section class="gallery" aria-label="Renders">
+      <figure class="span-all"><img src="../assets/images/project-lilith/cover.webp" alt="LILITH render, top view" loading="lazy"><figcaption class="mono">Render</figcaption></figure>
+      <figure><img src="../assets/images/project-lilith/render-rear.webp" alt="LILITH render, rear view showing the exhaust and four lift props" loading="lazy"><figcaption class="mono">Render, rear</figcaption></figure>
+      <figure><img src="../assets/images/project-lilith/render-side.webp" alt="LILITH render, underside" loading="lazy"><figcaption class="mono">Render, underside</figcaption></figure>
     </section>
 
     <section class="band band--grey">

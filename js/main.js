@@ -14,3 +14,22 @@ nav.addEventListener("click", (event) => {
     toggle.setAttribute("aria-expanded", "false");
   }
 });
+
+// Full-screen header video: browsers only autoplay muted, so offer a sound toggle.
+const header = document.querySelector(".site-header");
+const setHeaderHeight = () =>
+  document.documentElement.style.setProperty("--header-h", header.offsetHeight + "px");
+setHeaderHeight();
+new ResizeObserver(setHeaderHeight).observe(header);
+
+const heroVideo = document.querySelector(".video-hero-media");
+const soundButton = document.querySelector(".video-sound");
+
+if (heroVideo && soundButton) {
+  soundButton.addEventListener("click", () => {
+    heroVideo.muted = !heroVideo.muted;
+    if (!heroVideo.muted) heroVideo.play();
+    soundButton.textContent = heroVideo.muted ? "Sound on" : "Sound off";
+    soundButton.setAttribute("aria-pressed", String(!heroVideo.muted));
+  });
+}
